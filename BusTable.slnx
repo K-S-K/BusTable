@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BusTable.Core/BusTable.Core.csproj" />
+  <Project Path="BusTable.Service/BusTable.Service.csproj" />
+  <Project Path="BusTable.Site/BusTable.Site.csproj" />
+  <Project Path="BusTable.Test/BusTable.Test.csproj" />
+</Solution>

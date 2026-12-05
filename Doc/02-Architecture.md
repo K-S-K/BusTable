@@ -2,7 +2,7 @@
 
 ## Solution layout
 
-Four projects, all targeting `net7.0`:
+Four projects in `BusTable.slnx`, all targeting `net10.0`:
 
 | Project | SDK | Role |
 | --- | --- | --- |
