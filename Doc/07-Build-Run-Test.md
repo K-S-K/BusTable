@@ -2,10 +2,10 @@
 
 ## Prerequisites
 
-The projects target `net7.0`, which is out of support. A current SDK still
-builds them — verified here with .NET SDK 10.0.100 on macOS (arm64), which
-restores the `net7.0` reference assemblies automatically and emits only
-`NETSDK1138` "out of support" warnings.
+The projects target `net10.0`, so the .NET 10 SDK is required — verified here
+with .NET SDK 10.0.100 on macOS (arm64). The solution file is `BusTable.slnx`
+(the XML solution format), which needs SDK 9.0.200 or later, or Visual Studio
+17.13 or later.
 
 ## Build
 
@@ -14,7 +14,7 @@ dotnet build
 ```
 
 Expected result: **Build succeeded, 0 errors**, with warnings only —
-`NETSDK1138` (EOL framework), `MSB3539` (see below), and two nullability
+`NU1902`/`NU1903` (vulnerable package versions, see the backlog), `MSB3539` (see below), and two nullability
 warnings (`CS8604` in `Program.cs`, `CS8625` in `TestImportService.cs`).
 
 Note that `BusTable.Core` and `BusTable.Service` set
@@ -125,7 +125,6 @@ and nothing else.
 builds, tests and publishes the service on every push and pull request to
 `master`.
 
-It has drifted from the code: it pins `dotnet-version: 6.0.x` while the projects
-target `net7.0` (the migration in issue #39 did not update the workflow), and it
-uses `actions/checkout@v3` and `actions/upload-artifact@v3`, both superseded.
+It pins `dotnet-version: 10.0.x`, matching the `net10.0` target, and uses
+`actions/checkout@v7`, `actions/setup-dotnet@v6` and `actions/upload-artifact@v7`.
 The README badge is labelled "GitHub Pages" but points at this .NET workflow.
