@@ -125,6 +125,6 @@ and nothing else.
 builds, tests and publishes the service on every push and pull request to
 `master`.
 
-It pins `dotnet-version: 10.0.x`, matching the `net10.0` target. It still
-uses `actions/checkout@v3` and `actions/upload-artifact@v3`, both superseded.
+It pins `dotnet-version: 10.0.x`, matching the `net10.0` target, and uses
+`actions/checkout@v7`, `actions/setup-dotnet@v6` and `actions/upload-artifact@v7`.
 The README badge is labelled "GitHub Pages" but points at this .NET workflow.

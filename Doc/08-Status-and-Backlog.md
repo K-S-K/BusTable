@@ -148,8 +148,6 @@ query does not give you the nearest stops first. See
   start-up failure.
 - **The stale import path.** `appsettings.json` still points at
   `D:\Work\BusTable\SourceData\`, and no source data is committed.
-- **CI drift.** The workflow uses superseded action versions. See
-  [Build, Run and Test](07-Build-Run-Test.md).
 - **Outdated packages.** `Swashbuckle.AspNetCore` 6.2.3 and the old
   `Microsoft.NET.Test.Sdk` 17.1.0 (via a transitive `Newtonsoft.Json` 9.0.1)
   trigger `NU1902`/`NU1903` vulnerability warnings, and
